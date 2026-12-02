@@ -1,0 +1,7 @@
+# One-node kind cluster for the whole project (`kind create cluster --config k8s/kind-config.yaml`).
+# One node keeps memory low on an 8 GB laptop; everything is reached with kubectl port-forward.
+kind: Cluster
+apiVersion: kind.x-k8s.io/v1alpha4
+name: ops
+nodes:
+  - role: control-plane

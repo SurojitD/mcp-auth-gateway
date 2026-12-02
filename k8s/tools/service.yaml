@@ -1,0 +1,16 @@
+# Stable in-cluster address: http://tool-server.tools.svc.cluster.local:8081/mcp
+# The gateway (Day 2) is the only thing meant to call it.
+apiVersion: v1
+kind: Service
+metadata:
+  name: tool-server
+  namespace: tools
+  labels:
+    app.kubernetes.io/name: tool-server
+spec:
+  selector:
+    app.kubernetes.io/name: tool-server
+  ports:
+    - name: http
+      port: 8081
+      targetPort: http

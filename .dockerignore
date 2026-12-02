@@ -1,0 +1,8 @@
+# Keep the build context small: only POMs, the wrapper and sources are needed.
+**/target/
+.git/
+.idea/
+.claude/
+**/*.iml
+k8s/
+scripts/

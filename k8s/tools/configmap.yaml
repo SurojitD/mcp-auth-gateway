@@ -1,0 +1,10 @@
+# Settings that change per environment, kept out of the image.
+# Spring Boot maps TOOLSERVER_DATA_SEED to toolserver.data.seed.
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: tool-server
+  namespace: tools
+data:
+  TOOLSERVER_DATA_SEED: "42"
+  JAVA_TOOL_OPTIONS: "-Xmx256m -XX:+UseSerialGC -XX:+ExitOnOutOfMemoryError"
